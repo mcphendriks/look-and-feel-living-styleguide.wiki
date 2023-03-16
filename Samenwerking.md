@@ -272,3 +272,19 @@ input, label, textarea {
 ```
 
 ## Feedback kampvuur sessie 
+
+- Wat ging goed
+De samenwerking binnen ons team was in eerste instantie wat chaotisch omdat er nog geen duidelijk beeld is van de huisstijl van de opdrachtgever. Het was niet duidelijke hoe de componenten worden vormgegeven, hierdoor moesten wij als team bijna alles vanuit de kinderschoenen bedenken. 
+
+Na de taakverdeling was het duidelijk voor iedereen.
+Ik heb ervoor gezorgd dat ik elke dag aan de hand van de planning aan mijn component zou werken. Mijn component is af en de gegeven feedbackis erg positief. Dit komt vooral omdat ik de opdracht serieus nam en er bij elke stand-up ben geweest, hierdoor heb ik ook veel kunnen inbrengen in het team, zoals het voorstel van de lay-out en structuur van de componenten.
+
+- Wat kon beter
+Ik vond het erg lastig tussen om mijn mening te delen tussen de verschillende meningen over welke kleur, maat en vorm, binnen het team. In dit soort situatie pas ik mij graag aan. De communicatie verliep was stroef omdat niet iedereen aanwezig was of kon zijn. Hierdoor heeft niet iedereen zijn gebouwde component af.
+
+Hoewel code conventies erg belangrijk zijn, hebben we ze niet toegepast, wat resulteerde in problemen zoals verschillende manieren van klassen schrijven, inline CSS en dubbele code. 
+
+- Persoonlijke feedback
+Tijdens het kampvuur heeft iedereen feedback gegeven aan elkaar. 
+Het team heeft aangegeven dat ik een bijdrage was voor de samenwerking en dat ik mijn verantwoordelijkheid heb genomen. Daarnaast was ik geïnteresseerd en en behulpzaam en een lief persoon om mee samen te werken. 
+
